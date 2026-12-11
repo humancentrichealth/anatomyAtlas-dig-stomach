@@ -1,0 +1,1254 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3",
+  "handoff_bytes": 66674,
+  "handoff_sha256": "21d5167b134b08e8b63def3991f1f5f8a825dba2cc60fb072ae56a506d48d1ec",
+  "checked_at": "2026-11-30T01:32:44.802228+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\adult-whole-stomach-cardia-fundus-body-pyloric-antrum-sphincter-longitudinal-mucosal-rugae-and-gastric-vascular-arcades-skl2.10d",
+      "bytes": 442496,
+      "sha256": "fe8da0bb7b1a580178ce4fe436624d5903c5c4a6d1ad46c0b9997fd5970c9849",
+      "claimed": "fe8da0bb7b1a580178ce4fe436624d5903c5c4a6d1ad46c0b9997fd5970c9849"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\adult-whole-stomach-cardia-fundus-body-pyloric-antrum-sphincter-longitudinal-mucosal-rugae-and-gastric-vascular-arcades-skl2.sdfb",
+      "bytes": 270784,
+      "sha256": "607d1a59be05241d42017afe586adcdfd73c4c7359ec146d1ba5b6ec7fcb087a",
+      "claimed": "607d1a59be05241d42017afe586adcdfd73c4c7359ec146d1ba5b6ec7fcb087a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\adult-whole-stomach-cardia-fundus-body-pyloric-antrum-sphincter-longitudinal-mucosal-rugae-and-gastric-vascular-arcades-skl2.hmc",
+      "bytes": 14556550,
+      "sha256": "19dc162bcc3def86fede06d7b8ad1ed2c9c8ad334b33e2d9ed9534c1b5977513",
+      "claimed": "19dc162bcc3def86fede06d7b8ad1ed2c9c8ad334b33e2d9ed9534c1b5977513"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\adult-whole-stomach-cardia-fundus-body-pyloric-antrum-sphincter-longitudinal-mucosal-rugae-and-gastric-vascular-arcades-skl2.q42",
+      "bytes": 9363,
+      "sha256": "100e4457e4f877943a24edc46a6c9cf0a53176318e1bbe135bb6a1c35e16b702",
+      "claimed": "100e4457e4f877943a24edc46a6c9cf0a53176318e1bbe135bb6a1c35e16b702"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\element.q42",
+      "bytes": 9363,
+      "sha256": "d77f190f75c908ec93a7000c4361ad86682959f09620106ca58a27fc481c55e1",
+      "claimed": "d77f190f75c908ec93a7000c4361ad86682959f09620106ca58a27fc481c55e1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 389645,
+      "sha256": "c713d702e32e7bad99072cfa29e3815af0295a9e6e35199cbc7cdd616ef6c214",
+      "claimed": "c713d702e32e7bad99072cfa29e3815af0295a9e6e35199cbc7cdd616ef6c214"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 193110,
+      "sha256": "03d286b4c65501b7fef0abb58578a160cc033737bb3bd558bc5a406fff5ee43c",
+      "claimed": "03d286b4c65501b7fef0abb58578a160cc033737bb3bd558bc5a406fff5ee43c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 364668,
+      "sha256": "0b76cadd74a3df67183065d3c18cbd96bf1ffdc8b68c66651e9796ffa3d8a064",
+      "claimed": "0b76cadd74a3df67183065d3c18cbd96bf1ffdc8b68c66651e9796ffa3d8a064"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\geometry-qualification.json",
+      "bytes": 159415,
+      "sha256": "c874d4dd53997db12e306cc403284d10802b50183855a392f5bee54dac4acf86",
+      "claimed": "c874d4dd53997db12e306cc403284d10802b50183855a392f5bee54dac4acf86"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\cap-boundary-comparison.json",
+      "bytes": 4214,
+      "sha256": "7983648f408856a2e32daf0c4b886fe9a7b1a3e5c78a170123fac3ae74b15b2d",
+      "claimed": "7983648f408856a2e32daf0c4b886fe9a7b1a3e5c78a170123fac3ae74b15b2d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\target-and-plane-qualification.json",
+      "bytes": 4880,
+      "sha256": "021e16c2692c33b0e95676dfe1dd60fff3318e7e8a2d1dfd743ebb8e032e5fbc",
+      "claimed": "021e16c2692c33b0e95676dfe1dd60fff3318e7e8a2d1dfd743ebb8e032e5fbc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\native-view-observations.json",
+      "bytes": 2678,
+      "sha256": "8745e5c6385c1cb6f73bcdce46f92a5918667297b36f61372139e4b0c68979b9",
+      "claimed": "8745e5c6385c1cb6f73bcdce46f92a5918667297b36f61372139e4b0c68979b9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\model-validation.json",
+      "bytes": 7737,
+      "sha256": "fcdcf485cf0a293addc34766e237e902dfe27f5416aaeecc5b1212e631b518af",
+      "claimed": "fcdcf485cf0a293addc34766e237e902dfe27f5416aaeecc5b1212e631b518af"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\parameter-ledger.json",
+      "bytes": 3730,
+      "sha256": "da5801d7ac6cf1606a1cfea057029247a7a213de2801b8944b4957d0d0ac8df5",
+      "claimed": "da5801d7ac6cf1606a1cfea057029247a7a213de2801b8944b4957d0d0ac8df5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\semantic-parity.json",
+      "bytes": 219783,
+      "sha256": "8576a0d874ed8f9af4c8346ac39ce3620111b3eebcdf521821a4da5c0560b4a9",
+      "claimed": "8576a0d874ed8f9af4c8346ac39ce3620111b3eebcdf521821a4da5c0560b4a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\source-register.json",
+      "bytes": 6657,
+      "sha256": "e3b571d2677fe4bf4fcb55bc8b5ab60a65fee92adab1a54fe4205b72419a0708",
+      "claimed": "e3b571d2677fe4bf4fcb55bc8b5ab60a65fee92adab1a54fe4205b72419a0708"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\hmc-member-evidence.json",
+      "bytes": 7563,
+      "sha256": "f7219c794de448f2beeaf9559074e5768435409824bc5e3a64936b58442828d0",
+      "claimed": "f7219c794de448f2beeaf9559074e5768435409824bc5e3a64936b58442828d0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\verify-native.json",
+      "bytes": 10081,
+      "sha256": "c2b804de89b247cd9daaaf4d15b7bf4ffc040f923a7f4c50e9a15e363d69d065",
+      "claimed": "c2b804de89b247cd9daaaf4d15b7bf4ffc040f923a7f4c50e9a15e363d69d065"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\preview\\review-receipt.json",
+      "bytes": 4062,
+      "sha256": "0eb230aeb7e0d4cae7d30573c65c0ee63ab819ed55aa1a59928ce8ed93b936c6",
+      "claimed": "0eb230aeb7e0d4cae7d30573c65c0ee63ab819ed55aa1a59928ce8ed93b936c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\adult-whole-stomach-cardia-fundus-body-pyloric-antrum-sphincter-longitudinal-mucosal-rugae-and-gastric-vascular-arcades-skl2.hmc",
+      "bytes": 14556550,
+      "sha256": "19dc162bcc3def86fede06d7b8ad1ed2c9c8ad334b33e2d9ed9534c1b5977513",
+      "claimed": "19dc162bcc3def86fede06d7b8ad1ed2c9c8ad334b33e2d9ed9534c1b5977513"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\selection.json",
+      "bytes": 7475,
+      "sha256": "1496a7c2528487f8b089a59e27637ac1b8ce59c9e655c611ea7a82a3eb94d20d",
+      "claimed": "1496a7c2528487f8b089a59e27637ac1b8ce59c9e655c611ea7a82a3eb94d20d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\handoff.py",
+      "bytes": 4914,
+      "sha256": "fd80bbbbe6c8537f14532745f2e1dc4eee41a4fb020b77e2b7e943a045a54b10",
+      "claimed": "fd80bbbbe6c8537f14532745f2e1dc4eee41a4fb020b77e2b7e943a045a54b10"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\source.vibe",
+      "bytes": 362436,
+      "sha256": "b9c7d2c3744a71615343e18bfc8dd310c1bdb151586b085699ae111717f19d5d",
+      "claimed": "b9c7d2c3744a71615343e18bfc8dd310c1bdb151586b085699ae111717f19d5d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\repack.vibe",
+      "bytes": 4794,
+      "sha256": "a5c2148123398f042c5f27f3a49c7af2d7977426a17c2216c3ce5b88598972bb",
+      "claimed": "a5c2148123398f042c5f27f3a49c7af2d7977426a17c2216c3ce5b88598972bb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\author.py",
+      "bytes": 11973,
+      "sha256": "122d3202173fe2c5ffaa234862cdd51895e759d668d1992415d1a13698592a13",
+      "claimed": "122d3202173fe2c5ffaa234862cdd51895e759d668d1992415d1a13698592a13"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\semantics.py",
+      "bytes": 10155,
+      "sha256": "627a6c4cfd5da97eadf8a61f9cc21e4d4852a81e044ec56240ce31d52c1f65b2",
+      "claimed": "627a6c4cfd5da97eadf8a61f9cc21e4d4852a81e044ec56240ce31d52c1f65b2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\geometry_checks.py",
+      "bytes": 14914,
+      "sha256": "e1052a7e98a111aacad387caa3f22a2933d28a7470bc3a081948e52ff10d83e6",
+      "claimed": "e1052a7e98a111aacad387caa3f22a2933d28a7470bc3a081948e52ff10d83e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\motion.py",
+      "bytes": 2649,
+      "sha256": "fff4aa79231233fb1a3ce39a735db0db2bf8bd4f25be83e0e517f5080dd85713",
+      "claimed": "fff4aa79231233fb1a3ce39a735db0db2bf8bd4f25be83e0e517f5080dd85713"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\complete.py",
+      "bytes": 7312,
+      "sha256": "76c0fa5aeb66c9ae907ed648ca0fab2d8dcec7fa0c5fcd5f1b9ad041f33f211a",
+      "claimed": "76c0fa5aeb66c9ae907ed648ca0fab2d8dcec7fa0c5fcd5f1b9ad041f33f211a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native_cap_audit.py",
+      "bytes": 12329,
+      "sha256": "a4ea743719c57b42ddeb833a0cf4a70f9ba4799d60243457cb6e3995fd34af26",
+      "claimed": "a4ea743719c57b42ddeb833a0cf4a70f9ba4799d60243457cb6e3995fd34af26"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\adult-whole-stomach-cardia-fundus-body-pyloric-antrum-sphincter-longitudinal-mucosal-rugae-and-gastric-vascular-arcades-skl2.q42",
+      "bytes": 9363,
+      "sha256": "100e4457e4f877943a24edc46a6c9cf0a53176318e1bbe135bb6a1c35e16b702",
+      "claimed": "100e4457e4f877943a24edc46a6c9cf0a53176318e1bbe135bb6a1c35e16b702"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\antral-transit-gastric-registration.10d",
+      "bytes": 267072,
+      "sha256": "359004cdc692fd9e6b103c428048123d9ded93c558099624af4bfa5ebdff221a",
+      "claimed": "359004cdc692fd9e6b103c428048123d9ded93c558099624af4bfa5ebdff221a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\antral-transit-gastric-registration.sdfb",
+      "bytes": 224704,
+      "sha256": "f6057e751635a86d3a317b6306bfcfcdbd6671fa898276774aff013e70e91569",
+      "claimed": "f6057e751635a86d3a317b6306bfcfcdbd6671fa898276774aff013e70e91569"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\body-transit-gastric-registration.10d",
+      "bytes": 269504,
+      "sha256": "9d1d5188485f4f264229ba395eb77fd4255f03daee302f529f7fc7ee7f666589",
+      "claimed": "9d1d5188485f4f264229ba395eb77fd4255f03daee302f529f7fc7ee7f666589"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\body-transit-gastric-registration.sdfb",
+      "bytes": 216640,
+      "sha256": "6764354b0a491d0ea76d86ce3e91c7afc728650a2d07217932f282906ec43b75",
+      "claimed": "6764354b0a491d0ea76d86ce3e91c7afc728650a2d07217932f282906ec43b75"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\element.n3",
+      "bytes": 24069,
+      "sha256": "baf5abc756230c66a46fb3a946cefe21af552899d48bb2f09842d486ef7ff4cd",
+      "claimed": "baf5abc756230c66a46fb3a946cefe21af552899d48bb2f09842d486ef7ff4cd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\element.q42",
+      "bytes": 9363,
+      "sha256": "d77f190f75c908ec93a7000c4361ad86682959f09620106ca58a27fc481c55e1",
+      "claimed": "d77f190f75c908ec93a7000c4361ad86682959f09620106ca58a27fc481c55e1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\element.shacl.ttl",
+      "bytes": 1142,
+      "sha256": "060e851a04ff685e9584c3c47970907c2e0ecd7e71d1a386216959025715f588",
+      "claimed": "060e851a04ff685e9584c3c47970907c2e0ecd7e71d1a386216959025715f588"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\element.shex",
+      "bytes": 306,
+      "sha256": "1d0d0cca3c79420823a4d84d9e5cd2814e87038688038fba207c23f96b4e828f",
+      "claimed": "1d0d0cca3c79420823a4d84d9e5cd2814e87038688038fba207c23f96b4e828f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\gastric-fundic-corporeal-rugal-lumen.10d",
+      "bytes": 265984,
+      "sha256": "951592aa13625ff396c537fd61761840eca874b2116bde7a4ada472b8dc631e7",
+      "claimed": "951592aa13625ff396c537fd61761840eca874b2116bde7a4ada472b8dc631e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\gastric-fundic-corporeal-rugal-lumen.sdfb",
+      "bytes": 222400,
+      "sha256": "175f1a8423d05f07af956a8592122a0974e6c9cdef3367b1d54044b7deb54023",
+      "claimed": "175f1a8423d05f07af956a8592122a0974e6c9cdef3367b1d54044b7deb54023"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\manifest.q42.yaml",
+      "bytes": 1210,
+      "sha256": "89de78a5a70c6430ec470af15244a1d93b69081052f45b305f696499ca7afa11",
+      "claimed": "89de78a5a70c6430ec470af15244a1d93b69081052f45b305f696499ca7afa11"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\outlet-transit-gastric-registration.10d",
+      "bytes": 233536,
+      "sha256": "61b9920cfb0988213695af459a688c870d8146b456afaa2f5168899caa44831c",
+      "claimed": "61b9920cfb0988213695af459a688c870d8146b456afaa2f5168899caa44831c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\outlet-transit-gastric-registration.sdfb",
+      "bytes": 201664,
+      "sha256": "d46addbf96a37cc261f21bcb6f7fa4b6d499589e9f9135c1dee3195ae26c0738",
+      "claimed": "d46addbf96a37cc261f21bcb6f7fa4b6d499589e9f9135c1dee3195ae26c0738"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\partonomy-rules.n3",
+      "bytes": 387,
+      "sha256": "a78dd24b3e8abb833aab586e84b502eb0aeb59ef6636b9a015d222a236e2d80e",
+      "claimed": "a78dd24b3e8abb833aab586e84b502eb0aeb59ef6636b9a015d222a236e2d80e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\proximal-transit-gastric-registration.10d",
+      "bytes": 257408,
+      "sha256": "4a13e27444441ee2c1401c5294e0132c0507b6858ec9f267c77a661603db307e",
+      "claimed": "4a13e27444441ee2c1401c5294e0132c0507b6858ec9f267c77a661603db307e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\proximal-transit-gastric-registration.sdfb",
+      "bytes": 210880,
+      "sha256": "5f3734139a20ec9156eab8dda28c94d7acda0420b6234c9622e13040fa41ed7c",
+      "claimed": "5f3734139a20ec9156eab8dda28c94d7acda0420b6234c9622e13040fa41ed7c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\pyloric-antral-canal-sphincteric-lumen.10d",
+      "bytes": 219712,
+      "sha256": "0e9b8034e37428e4115542d4a9baa9d1f7b525bb04f42127d357f07ef1c2ba6b",
+      "claimed": "0e9b8034e37428e4115542d4a9baa9d1f7b525bb04f42127d357f07ef1c2ba6b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\pyloric-antral-canal-sphincteric-lumen.sdfb",
+      "bytes": 185536,
+      "sha256": "01008cee7f117eab937648dcb6c506487c1d85973c5c73f91722f81606f7e48d",
+      "claimed": "01008cee7f117eab937648dcb6c506487c1d85973c5c73f91722f81606f7e48d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\semantic-parity.json",
+      "bytes": 219783,
+      "sha256": "8576a0d874ed8f9af4c8346ac39ce3620111b3eebcdf521821a4da5c0560b4a9",
+      "claimed": "8576a0d874ed8f9af4c8346ac39ce3620111b3eebcdf521821a4da5c0560b4a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\source-register.json",
+      "bytes": 6657,
+      "sha256": "e3b571d2677fe4bf4fcb55bc8b5ab60a65fee92adab1a54fe4205b72419a0708",
+      "claimed": "e3b571d2677fe4bf4fcb55bc8b5ab60a65fee92adab1a54fe4205b72419a0708"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\species.md",
+      "bytes": 1422,
+      "sha256": "cbd0a97db14a7f3f1f2d48540721770223780965cb21fb2a0210822da326f69c",
+      "claimed": "cbd0a97db14a7f3f1f2d48540721770223780965cb21fb2a0210822da326f69c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\actuator-witness\\body-contraction.10d",
+      "bytes": 21760,
+      "sha256": "123ba2ef57e51a576d13ecdc2b8603324d535fbd7f0b3e4fbe7efb32933c1031",
+      "claimed": "123ba2ef57e51a576d13ecdc2b8603324d535fbd7f0b3e4fbe7efb32933c1031"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\actuator-witness\\body-recovered.10d",
+      "bytes": 23360,
+      "sha256": "4022d50008d56cba75622b3964c9a4b0c436c84021258a14cdc51414cf387945",
+      "claimed": "4022d50008d56cba75622b3964c9a4b0c436c84021258a14cdc51414cf387945"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\actuator-witness\\body-rest.10d",
+      "bytes": 23360,
+      "sha256": "17b5718db0cf992fe7fad3d174fe9a5038fa4fd165c5000673228106139be040",
+      "claimed": "17b5718db0cf992fe7fad3d174fe9a5038fa4fd165c5000673228106139be040"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\actuator-witness\\pyloric-antrum-contraction.10d",
+      "bytes": 12160,
+      "sha256": "ef00c6876eae5fc892b9547c4f533d9d7999e69e8b78b05538b67e9148026f7b",
+      "claimed": "ef00c6876eae5fc892b9547c4f533d9d7999e69e8b78b05538b67e9148026f7b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\actuator-witness\\pyloric-antrum-recovered.10d",
+      "bytes": 11840,
+      "sha256": "f2258591888f4262fb9235ed027e98485050a7555a2718b7a75df7ffcb870b88",
+      "claimed": "f2258591888f4262fb9235ed027e98485050a7555a2718b7a75df7ffcb870b88"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\actuator-witness\\pyloric-antrum-rest.10d",
+      "bytes": 11840,
+      "sha256": "bd30cf29481b26614bae52024dc26d5ed256778eb868b02a2050d1584b2d8830",
+      "claimed": "bd30cf29481b26614bae52024dc26d5ed256778eb868b02a2050d1584b2d8830"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\actuator-witness\\pyloric-sphincter-contraction.10d",
+      "bytes": 10496,
+      "sha256": "fb4fa887b8f9cf4f560c2583eabba97400917f0e5a17e3c4f7a67693a8bcfd78",
+      "claimed": "fb4fa887b8f9cf4f560c2583eabba97400917f0e5a17e3c4f7a67693a8bcfd78"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\actuator-witness\\pyloric-sphincter-recovered.10d",
+      "bytes": 10496,
+      "sha256": "3b731e4ac9721bc5af1a606411bfb3c4b299a8fb0de3e1863fd0c4fdb59c581d",
+      "claimed": "3b731e4ac9721bc5af1a606411bfb3c4b299a8fb0de3e1863fd0c4fdb59c581d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\actuator-witness\\pyloric-sphincter-rest.10d",
+      "bytes": 10496,
+      "sha256": "903a60e730923dafc68e06e79f8b1662fe01f752a6c1304328143be33a00ea73",
+      "claimed": "903a60e730923dafc68e06e79f8b1662fe01f752a6c1304328143be33a00ea73"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\authoring\\antral-transit.vibe",
+      "bytes": 84163,
+      "sha256": "0483f4c788362e61a33cf6fbd5645491e251f33181f73e624fe00c7a299411c4",
+      "claimed": "0483f4c788362e61a33cf6fbd5645491e251f33181f73e624fe00c7a299411c4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\authoring\\author.py",
+      "bytes": 11973,
+      "sha256": "122d3202173fe2c5ffaa234862cdd51895e759d668d1992415d1a13698592a13",
+      "claimed": "122d3202173fe2c5ffaa234862cdd51895e759d668d1992415d1a13698592a13"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\authoring\\body-transit.vibe",
+      "bytes": 92664,
+      "sha256": "4b5d3ef9734237340f8f16274348e8450944b55f59f92fce936b2e16509822ae",
+      "claimed": "4b5d3ef9734237340f8f16274348e8450944b55f59f92fce936b2e16509822ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\authoring\\complete.py",
+      "bytes": 7312,
+      "sha256": "76c0fa5aeb66c9ae907ed648ca0fab2d8dcec7fa0c5fcd5f1b9ad041f33f211a",
+      "claimed": "76c0fa5aeb66c9ae907ed648ca0fab2d8dcec7fa0c5fcd5f1b9ad041f33f211a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\authoring\\fundic.vibe",
+      "bytes": 76835,
+      "sha256": "305da41dab8d4455f23ccf633387b2fbebb30810ea8bd71a93a466248505125f",
+      "claimed": "305da41dab8d4455f23ccf633387b2fbebb30810ea8bd71a93a466248505125f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\authoring\\geometry_checks.py",
+      "bytes": 14914,
+      "sha256": "e1052a7e98a111aacad387caa3f22a2933d28a7470bc3a081948e52ff10d83e6",
+      "claimed": "e1052a7e98a111aacad387caa3f22a2933d28a7470bc3a081948e52ff10d83e6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\authoring\\gross-reference.vibe",
+      "bytes": 949864,
+      "sha256": "f0b8c32af522165937aafb5c4308cc992578459850aa610a24e80ff4e1be3308",
+      "claimed": "f0b8c32af522165937aafb5c4308cc992578459850aa610a24e80ff4e1be3308"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\authoring\\motion.py",
+      "bytes": 2649,
+      "sha256": "fff4aa79231233fb1a3ce39a735db0db2bf8bd4f25be83e0e517f5080dd85713",
+      "claimed": "fff4aa79231233fb1a3ce39a735db0db2bf8bd4f25be83e0e517f5080dd85713"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\authoring\\native_cap_audit.py",
+      "bytes": 12329,
+      "sha256": "a4ea743719c57b42ddeb833a0cf4a70f9ba4799d60243457cb6e3995fd34af26",
+      "claimed": "a4ea743719c57b42ddeb833a0cf4a70f9ba4799d60243457cb6e3995fd34af26"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\authoring\\outlet-transit.vibe",
+      "bytes": 74201,
+      "sha256": "77a3f9b391ed3bc4509789a9164494db95304756510f344553465508393e5d6d",
+      "claimed": "77a3f9b391ed3bc4509789a9164494db95304756510f344553465508393e5d6d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\authoring\\propulsion-actuators.vibe",
+      "bytes": 790453,
+      "sha256": "038ab8cfb609ff0e89f99649c7dca6b496649fae71ac78d941545bee130e801b",
+      "claimed": "038ab8cfb609ff0e89f99649c7dca6b496649fae71ac78d941545bee130e801b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\authoring\\proximal-transit.vibe",
+      "bytes": 76418,
+      "sha256": "48dd528f64c6968f6433a31ab4f97662ef148af15d34c7dc8f284c3159fcbf6b",
+      "claimed": "48dd528f64c6968f6433a31ab4f97662ef148af15d34c7dc8f284c3159fcbf6b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\authoring\\pyloric.vibe",
+      "bytes": 79569,
+      "sha256": "f669ae6226c1ade4e7ab9edc1ad9881794dfe04a05468877dbd3a7f6ba0bd10f",
+      "claimed": "f669ae6226c1ade4e7ab9edc1ad9881794dfe04a05468877dbd3a7f6ba0bd10f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\authoring\\semantics.py",
+      "bytes": 10155,
+      "sha256": "627a6c4cfd5da97eadf8a61f9cc21e4d4852a81e044ec56240ce31d52c1f65b2",
+      "claimed": "627a6c4cfd5da97eadf8a61f9cc21e4d4852a81e044ec56240ce31d52c1f65b2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\authoring\\whole.vibe",
+      "bytes": 362436,
+      "sha256": "b9c7d2c3744a71615343e18bfc8dd310c1bdb151586b085699ae111717f19d5d",
+      "claimed": "b9c7d2c3744a71615343e18bfc8dd310c1bdb151586b085699ae111717f19d5d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\layers\\inner-oblique-muscular-layer.10d",
+      "bytes": 94784,
+      "sha256": "91260fb56e3429e37bc58f01c69a902754607d59902aac8cd417618eb4cc2138",
+      "claimed": "91260fb56e3429e37bc58f01c69a902754607d59902aac8cd417618eb4cc2138"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\layers\\middle-circular-muscular-layer.10d",
+      "bytes": 94784,
+      "sha256": "390ea745f69f3f6dd3dd819c3738aa850047ddc0d237f1b50ac8d1a511e61cc3",
+      "claimed": "390ea745f69f3f6dd3dd819c3738aa850047ddc0d237f1b50ac8d1a511e61cc3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\layers\\outer-longitudinal-muscular-layer.10d",
+      "bytes": 94784,
+      "sha256": "499fd2a4a111ea0fd64c41373f444d1a8ea3aea04516a833e9611a3f7c00aab8",
+      "claimed": "499fd2a4a111ea0fd64c41373f444d1a8ea3aea04516a833e9611a3f7c00aab8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\organs\\greater_arcade.10d",
+      "bytes": 25088,
+      "sha256": "2f2c2c877cb907f7883a163a534f3684902a5a78561b37b5131e15d104424033",
+      "claimed": "2f2c2c877cb907f7883a163a534f3684902a5a78561b37b5131e15d104424033"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\organs\\lesser_arcade.10d",
+      "bytes": 28544,
+      "sha256": "c8de65c85532f4e03a0d175d7e0e28c1876c11e692455e7d809bd1f75de062e4",
+      "claimed": "c8de65c85532f4e03a0d175d7e0e28c1876c11e692455e7d809bd1f75de062e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\organs\\stomach.10d",
+      "bytes": 113088,
+      "sha256": "166411e3a6ff3193b6624024fb2619f2e6f7bd1e4c5ba07494411b2166add815",
+      "claimed": "166411e3a6ff3193b6624024fb2619f2e6f7bd1e4c5ba07494411b2166add815"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\rights\\authorship.n3",
+      "bytes": 629,
+      "sha256": "a70b0f536d4cab5e52a3a2ec07e49f45d6e728debb7ecb6336c703d879892d7d",
+      "claimed": "a70b0f536d4cab5e52a3a2ec07e49f45d6e728debb7ecb6336c703d879892d7d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\sections\\axial-fundic-corporeal-rugal-companion.json",
+      "bytes": 1357,
+      "sha256": "002c8079d939cbd5502132339909da12159f8d797e3e08bf14b541e1b8be502b",
+      "claimed": "002c8079d939cbd5502132339909da12159f8d797e3e08bf14b541e1b8be502b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\sections\\axial-pyloric-sphincter-antrum.json",
+      "bytes": 1345,
+      "sha256": "2b6925dd17c22d0bcbf151a1d75fac8fc3a66bfbe0dc2374899febb1cf11df8e",
+      "claimed": "2b6925dd17c22d0bcbf151a1d75fac8fc3a66bfbe0dc2374899febb1cf11df8e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\sections\\coronal-whole-stomach-rugae-pylorus.json",
+      "bytes": 1005,
+      "sha256": "8d48c30385e847402925e61a227da21542041530590e642bcf7d35a8e0574ee6",
+      "claimed": "8d48c30385e847402925e61a227da21542041530590e642bcf7d35a8e0574ee6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\sections\\oblique-transverse-pyloric-ring-companion.json",
+      "bytes": 1421,
+      "sha256": "6a2ffc2643ef9ab8981f91df079249d6864a484db60d074f646f94d0b168d724",
+      "claimed": "6a2ffc2643ef9ab8981f91df079249d6864a484db60d074f646f94d0b168d724"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\sections\\sagittal-cardia-fundus-body.json",
+      "bytes": 1005,
+      "sha256": "2bf1489b89cb2870801fe09314efbb3bfdcdefc1facd8fdea57b074985c7d9ab",
+      "claimed": "2bf1489b89cb2870801fe09314efbb3bfdcdefc1facd8fdea57b074985c7d9ab"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\export\\views\\coronal-mucosal-visual-dissection.10d",
+      "bytes": 73600,
+      "sha256": "b30cfcb0f1b21bc3b7f4960759428a1bcd392ab4dca957d6f7eb9941b11e26ea",
+      "claimed": "b30cfcb0f1b21bc3b7f4960759428a1bcd392ab4dca957d6f7eb9941b11e26ea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\supplementary\\circular-coat.log",
+      "bytes": 144,
+      "sha256": "7e43555c3183e0ae5e2cbdd4854d525aa5a5f195afafd2b502d6b66615e60c13",
+      "claimed": "7e43555c3183e0ae5e2cbdd4854d525aa5a5f195afafd2b502d6b66615e60c13"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\supplementary\\fundic-registration.log",
+      "bytes": 150,
+      "sha256": "cba4b14bfb9a8a88e93a2efb1d7be50f8ff2ffb3c8a892c195e5a23f7a32c5fb",
+      "claimed": "cba4b14bfb9a8a88e93a2efb1d7be50f8ff2ffb3c8a892c195e5a23f7a32c5fb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\supplementary\\mucosal-dissection.log",
+      "bytes": 149,
+      "sha256": "533c20c673342ae11994a9a5e57b3fd45198925fae565dab85163296e9db4682",
+      "claimed": "533c20c673342ae11994a9a5e57b3fd45198925fae565dab85163296e9db4682"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\supplementary\\pyloric-registration.log",
+      "bytes": 151,
+      "sha256": "745af7326a57177e27352718effea9a4f077a4763a37b02d5a4c0ef7ce27a56a",
+      "claimed": "745af7326a57177e27352718effea9a4f077a4763a37b02d5a4c0ef7ce27a56a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\supplementary\\circular-coat\\front-view-assumed.png",
+      "bytes": 313097,
+      "sha256": "938c804806df5412926689c84b0c11b5eed4aa2aa614e42d525794d5649ee2b9",
+      "claimed": "938c804806df5412926689c84b0c11b5eed4aa2aa614e42d525794d5649ee2b9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\supplementary\\circular-coat\\index.html",
+      "bytes": 1119157,
+      "sha256": "bdd4b6c4c976df09f627ad91784e0c2f4fe38fd4a65f1f3c4f2feebe9f4ae675",
+      "claimed": "bdd4b6c4c976df09f627ad91784e0c2f4fe38fd4a65f1f3c4f2feebe9f4ae675"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\supplementary\\circular-coat\\review-receipt.json",
+      "bytes": 3761,
+      "sha256": "950c0d5dbbe3954e33a3a531a2f1cc28476e7ebfbc818cb715dc0494cd8a09c9",
+      "claimed": "950c0d5dbbe3954e33a3a531a2f1cc28476e7ebfbc818cb715dc0494cd8a09c9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\supplementary\\circular-coat\\side-view-assumed.png",
+      "bytes": 197972,
+      "sha256": "f57c2eb4ca6633677ffd387577c8539f1c728458ae170a315a432e479318902b",
+      "claimed": "f57c2eb4ca6633677ffd387577c8539f1c728458ae170a315a432e479318902b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\supplementary\\circular-coat\\three-quarter-view-assumed.png",
+      "bytes": 311327,
+      "sha256": "b8321e21d4a94fda7e8120b886616bef4e4a49d359ec9207a90a900fc8c313c6",
+      "claimed": "b8321e21d4a94fda7e8120b886616bef4e4a49d359ec9207a90a900fc8c313c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\supplementary\\fundic-registration\\front-view-assumed.png",
+      "bytes": 289368,
+      "sha256": "fa47effb69e4d35bb790a1dc46db0fddac2adaa4785e008147ef9380524f71eb",
+      "claimed": "fa47effb69e4d35bb790a1dc46db0fddac2adaa4785e008147ef9380524f71eb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\supplementary\\fundic-registration\\index.html",
+      "bytes": 1126888,
+      "sha256": "d8aa4493d6a9e4cd5e929e8b94d79f43469a97daa207c10f70584ea8420699a2",
+      "claimed": "d8aa4493d6a9e4cd5e929e8b94d79f43469a97daa207c10f70584ea8420699a2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\supplementary\\fundic-registration\\review-receipt.json",
+      "bytes": 3762,
+      "sha256": "227e7d0c77bc29354a46a3ee8c586eaa7c54d6a7cfb167bb954021045d1777cd",
+      "claimed": "227e7d0c77bc29354a46a3ee8c586eaa7c54d6a7cfb167bb954021045d1777cd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\supplementary\\fundic-registration\\side-view-assumed.png",
+      "bytes": 236619,
+      "sha256": "33e4a0ea83391c1fd190d55e73668333e6f89adc759218c2c703c8f838158cb7",
+      "claimed": "33e4a0ea83391c1fd190d55e73668333e6f89adc759218c2c703c8f838158cb7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\supplementary\\fundic-registration\\three-quarter-view-assumed.png",
+      "bytes": 302211,
+      "sha256": "a33b4f185124d901add99266ddee8e8a8a90f91f9c0952a9556662dc7838a381",
+      "claimed": "a33b4f185124d901add99266ddee8e8a8a90f91f9c0952a9556662dc7838a381"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\supplementary\\mucosal-dissection\\front-view-assumed.png",
+      "bytes": 450425,
+      "sha256": "9c0fdd7b59a3205326c443d4efb18a3f4fc79dbfeb72ff1a5e58561a56bfa4f4",
+      "claimed": "9c0fdd7b59a3205326c443d4efb18a3f4fc79dbfeb72ff1a5e58561a56bfa4f4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\supplementary\\mucosal-dissection\\index.html",
+      "bytes": 1351594,
+      "sha256": "1816ed1ddbe487c00a37e3c509c5f44828e7d10095cf284412d061c008581541",
+      "claimed": "1816ed1ddbe487c00a37e3c509c5f44828e7d10095cf284412d061c008581541"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\supplementary\\mucosal-dissection\\review-receipt.json",
+      "bytes": 3780,
+      "sha256": "b0b9aba253985ca8394ff1fac6b4bc3b3a8cfd87a1350fce9c47801d4b04562c",
+      "claimed": "b0b9aba253985ca8394ff1fac6b4bc3b3a8cfd87a1350fce9c47801d4b04562c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\supplementary\\mucosal-dissection\\side-view-assumed.png",
+      "bytes": 116593,
+      "sha256": "e18eeafe72f68ec14623ce61105967c0539df661800e3a41111cd3eab2dac98d",
+      "claimed": "e18eeafe72f68ec14623ce61105967c0539df661800e3a41111cd3eab2dac98d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\supplementary\\mucosal-dissection\\three-quarter-view-assumed.png",
+      "bytes": 429685,
+      "sha256": "eb2ae5c50b56b1abe6645738b6136f66c337dee526d54c4cab7ee0bdc1399281",
+      "claimed": "eb2ae5c50b56b1abe6645738b6136f66c337dee526d54c4cab7ee0bdc1399281"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\supplementary\\pyloric-registration\\front-view-assumed.png",
+      "bytes": 397184,
+      "sha256": "5bc0dc722f84359c9d578c972e81b93368298e4738755b5c31e12eeda8251ebc",
+      "claimed": "5bc0dc722f84359c9d578c972e81b93368298e4738755b5c31e12eeda8251ebc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\supplementary\\pyloric-registration\\index.html",
+      "bytes": 1670057,
+      "sha256": "ad4b4a8bdbc6f24e4c6c42181a4d9a470fd95baf40d562dee2be79cd2f7fea6a",
+      "claimed": "ad4b4a8bdbc6f24e4c6c42181a4d9a470fd95baf40d562dee2be79cd2f7fea6a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\supplementary\\pyloric-registration\\review-receipt.json",
+      "bytes": 3777,
+      "sha256": "31337cf7503557949926ad031d967bc7664d216ce0ea75c0fa55d9f6e7318e0e",
+      "claimed": "31337cf7503557949926ad031d967bc7664d216ce0ea75c0fa55d9f6e7318e0e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\supplementary\\pyloric-registration\\side-view-assumed.png",
+      "bytes": 365287,
+      "sha256": "3a38cec99c5de1a872d589d9a9d518c72a063e85aae608e135229ded70cb98ae",
+      "claimed": "3a38cec99c5de1a872d589d9a9d518c72a063e85aae608e135229ded70cb98ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\supplementary\\pyloric-registration\\three-quarter-view-assumed.png",
+      "bytes": 473085,
+      "sha256": "04ae8cabee253f380dd07c3797707dafd17e339ff8edf0cd911122d0109afd45",
+      "claimed": "04ae8cabee253f380dd07c3797707dafd17e339ff8edf0cd911122d0109afd45"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\field-antral-transit\\source-leaf.hmc",
+      "bytes": 595635,
+      "sha256": "6159b6d3064459debb5a6f536ad6fab8858ed92dc63333fff8e9033407ec566d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\field-body-transit\\source-leaf.hmc",
+      "bytes": 595628,
+      "sha256": "3293bcf6007cef7e9af564890d344212a4f00b1accf4c81f5507f6f5e0cc1ff3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\field-fundic\\source-leaf.hmc",
+      "bytes": 587851,
+      "sha256": "c858c795302d834a3c239be0fb2a0957d3f1861cf3adfa59419c3e841ce3eb6c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\field-outlet-transit\\source-leaf.hmc",
+      "bytes": 530101,
+      "sha256": "a260ce6e4012615ca7d6aa7383a200c8981b06d01561f5e0fd3b0834a765b2c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\field-proximal-transit\\source-leaf.hmc",
+      "bytes": 562873,
+      "sha256": "ea1aa7900cd7ec618ada9c1592450f2148ef9f36f44417a4a2711a31dfc9f6f8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\field-pyloric\\source-leaf.hmc",
+      "bytes": 505931,
+      "sha256": "e55f28cbba5607e92045117b339092e0c83eed93a2db06361415ff6174ecda2e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\field-whole\\source-leaf.hmc",
+      "bytes": 1113099,
+      "sha256": "f30f84f3207e533c48ecdeb7d79e4ef2146132a9c1d1c867b0eea8d4b774adab"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\geometry\\source-leaf.hmc",
+      "bytes": 1689104,
+      "sha256": "2602c1bb2569e9d74969ec74a037d283d7ae8d6a876020db761d47abd77c7da2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\native-actuator-final\\source-leaf.hmc",
+      "bytes": 977680,
+      "sha256": "c04a6eb2fba0e78ef95fd555947c1e1e7afe4d55564e57fd2c6017f2c540c40c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-b\\geometry\\source-leaf.hmc",
+      "bytes": 1693200,
+      "sha256": "fde9402efba62f812e17d03a54da871e70c541007ddf3c7808fd0d2c10b6be9d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-a\\field-antral-transit\\source-leaf.hmc",
+      "bytes": 595635,
+      "sha256": "6159b6d3064459debb5a6f536ad6fab8858ed92dc63333fff8e9033407ec566d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-a\\field-body-transit\\source-leaf.hmc",
+      "bytes": 587438,
+      "sha256": "ed05d6b439797eb912da60f4070670966950537cff66641aef9cb655d7d844a0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-a\\field-fundic\\source-leaf.hmc",
+      "bytes": 587849,
+      "sha256": "be17621d70c83d865bc8acb08f419d785ce0e5103dfda7b2834f5c8c1b8146fc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-a\\field-outlet-transit\\source-leaf.hmc",
+      "bytes": 530101,
+      "sha256": "a260ce6e4012615ca7d6aa7383a200c8981b06d01561f5e0fd3b0834a765b2c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-a\\field-proximal-transit\\source-leaf.hmc",
+      "bytes": 554674,
+      "sha256": "d983d63cc1703df57678b67c27dcbefb7ff5e20db3021f212284a393f1381393"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-a\\field-pyloric\\source-leaf.hmc",
+      "bytes": 505931,
+      "sha256": "e55f28cbba5607e92045117b339092e0c83eed93a2db06361415ff6174ecda2e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-a\\geometry\\source-leaf.hmc",
+      "bytes": 1693205,
+      "sha256": "42a2a82425add4d3f32a6722d9c2a660ea1cd8afc2f337202f56f1c1e180f026"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\proof-preflight\\antral-transit-gastric-registration.10d",
+      "bytes": 267072,
+      "sha256": "359004cdc692fd9e6b103c428048123d9ded93c558099624af4bfa5ebdff221a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\proof-preflight\\body-transit-gastric-registration.10d",
+      "bytes": 269504,
+      "sha256": "9d1d5188485f4f264229ba395eb77fd4255f03daee302f529f7fc7ee7f666589"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\proof-preflight\\gastric-fundic-corporeal-rugal-lumen.10d",
+      "bytes": 265984,
+      "sha256": "951592aa13625ff396c537fd61761840eca874b2116bde7a4ada472b8dc631e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\proof-preflight\\outlet-transit-gastric-registration.10d",
+      "bytes": 233536,
+      "sha256": "61b9920cfb0988213695af459a688c870d8146b456afaa2f5168899caa44831c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\proof-preflight\\proximal-transit-gastric-registration.10d",
+      "bytes": 257408,
+      "sha256": "4a13e27444441ee2c1401c5294e0132c0507b6858ec9f267c77a661603db307e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\proof-preflight\\pyloric-antral-canal-sphincteric-lumen.10d",
+      "bytes": 219712,
+      "sha256": "0e9b8034e37428e4115542d4a9baa9d1f7b525bb04f42127d357f07ef1c2ba6b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\proof-preflight\\actuator-witness\\body-contraction.10d",
+      "bytes": 21760,
+      "sha256": "123ba2ef57e51a576d13ecdc2b8603324d535fbd7f0b3e4fbe7efb32933c1031"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\proof-preflight\\actuator-witness\\body-recovered.10d",
+      "bytes": 23360,
+      "sha256": "4022d50008d56cba75622b3964c9a4b0c436c84021258a14cdc51414cf387945"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\proof-preflight\\actuator-witness\\body-rest.10d",
+      "bytes": 23360,
+      "sha256": "17b5718db0cf992fe7fad3d174fe9a5038fa4fd165c5000673228106139be040"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\proof-preflight\\actuator-witness\\pyloric-antrum-contraction.10d",
+      "bytes": 12160,
+      "sha256": "ef00c6876eae5fc892b9547c4f533d9d7999e69e8b78b05538b67e9148026f7b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\proof-preflight\\actuator-witness\\pyloric-antrum-recovered.10d",
+      "bytes": 11840,
+      "sha256": "f2258591888f4262fb9235ed027e98485050a7555a2718b7a75df7ffcb870b88"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\proof-preflight\\actuator-witness\\pyloric-antrum-rest.10d",
+      "bytes": 11840,
+      "sha256": "bd30cf29481b26614bae52024dc26d5ed256778eb868b02a2050d1584b2d8830"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\proof-preflight\\actuator-witness\\pyloric-sphincter-contraction.10d",
+      "bytes": 10496,
+      "sha256": "fb4fa887b8f9cf4f560c2583eabba97400917f0e5a17e3c4f7a67693a8bcfd78"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\proof-preflight\\actuator-witness\\pyloric-sphincter-recovered.10d",
+      "bytes": 10496,
+      "sha256": "3b731e4ac9721bc5af1a606411bfb3c4b299a8fb0de3e1863fd0c4fdb59c581d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\proof-preflight\\actuator-witness\\pyloric-sphincter-rest.10d",
+      "bytes": 10496,
+      "sha256": "903a60e730923dafc68e06e79f8b1662fe01f752a6c1304328143be33a00ea73"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\proof-preflight\\layers\\inner-oblique-muscular-layer.10d",
+      "bytes": 94784,
+      "sha256": "91260fb56e3429e37bc58f01c69a902754607d59902aac8cd417618eb4cc2138"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\proof-preflight\\layers\\middle-circular-muscular-layer.10d",
+      "bytes": 94784,
+      "sha256": "390ea745f69f3f6dd3dd819c3738aa850047ddc0d237f1b50ac8d1a511e61cc3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\proof-preflight\\layers\\outer-longitudinal-muscular-layer.10d",
+      "bytes": 94784,
+      "sha256": "499fd2a4a111ea0fd64c41373f444d1a8ea3aea04516a833e9611a3f7c00aab8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\proof-preflight\\organs\\greater_arcade.10d",
+      "bytes": 25088,
+      "sha256": "2f2c2c877cb907f7883a163a534f3684902a5a78561b37b5131e15d104424033"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\proof-preflight\\organs\\lesser_arcade.10d",
+      "bytes": 28544,
+      "sha256": "c8de65c85532f4e03a0d175d7e0e28c1876c11e692455e7d809bd1f75de062e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\proof-preflight\\organs\\stomach.10d",
+      "bytes": 113088,
+      "sha256": "166411e3a6ff3193b6624024fb2619f2e6f7bd1e4c5ba07494411b2166add815"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\proof-preflight\\views\\coronal-mucosal-visual-dissection.10d",
+      "bytes": 73600,
+      "sha256": "b30cfcb0f1b21bc3b7f4960759428a1bcd392ab4dca957d6f7eb9941b11e26ea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\native-actuator-final\\export\\actuator-witness\\body-contraction.10d",
+      "bytes": 21760,
+      "sha256": "123ba2ef57e51a576d13ecdc2b8603324d535fbd7f0b3e4fbe7efb32933c1031"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\native-actuator-final\\export\\actuator-witness\\body-recovered.10d",
+      "bytes": 23360,
+      "sha256": "4022d50008d56cba75622b3964c9a4b0c436c84021258a14cdc51414cf387945"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\native-actuator-final\\export\\actuator-witness\\body-rest.10d",
+      "bytes": 23360,
+      "sha256": "17b5718db0cf992fe7fad3d174fe9a5038fa4fd165c5000673228106139be040"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\native-actuator-final\\export\\actuator-witness\\pyloric-antrum-contraction.10d",
+      "bytes": 12160,
+      "sha256": "ef00c6876eae5fc892b9547c4f533d9d7999e69e8b78b05538b67e9148026f7b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\native-actuator-final\\export\\actuator-witness\\pyloric-antrum-recovered.10d",
+      "bytes": 11840,
+      "sha256": "f2258591888f4262fb9235ed027e98485050a7555a2718b7a75df7ffcb870b88"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\native-actuator-final\\export\\actuator-witness\\pyloric-antrum-rest.10d",
+      "bytes": 11840,
+      "sha256": "bd30cf29481b26614bae52024dc26d5ed256778eb868b02a2050d1584b2d8830"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\native-actuator-final\\export\\actuator-witness\\pyloric-sphincter-contraction.10d",
+      "bytes": 10496,
+      "sha256": "fb4fa887b8f9cf4f560c2583eabba97400917f0e5a17e3c4f7a67693a8bcfd78"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\native-actuator-final\\export\\actuator-witness\\pyloric-sphincter-recovered.10d",
+      "bytes": 10496,
+      "sha256": "3b731e4ac9721bc5af1a606411bfb3c4b299a8fb0de3e1863fd0c4fdb59c581d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\native-actuator-final\\export\\actuator-witness\\pyloric-sphincter-rest.10d",
+      "bytes": 10496,
+      "sha256": "903a60e730923dafc68e06e79f8b1662fe01f752a6c1304328143be33a00ea73"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\geometry\\export\\greater_arcade.10d",
+      "bytes": 25088,
+      "sha256": "2f2c2c877cb907f7883a163a534f3684902a5a78561b37b5131e15d104424033"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\geometry\\export\\lesser_arcade.10d",
+      "bytes": 28544,
+      "sha256": "c8de65c85532f4e03a0d175d7e0e28c1876c11e692455e7d809bd1f75de062e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\geometry\\export\\stomach.10d",
+      "bytes": 113088,
+      "sha256": "166411e3a6ff3193b6624024fb2619f2e6f7bd1e4c5ba07494411b2166add815"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\geometry\\export\\whole.10d",
+      "bytes": 160064,
+      "sha256": "5f2b36010356404fc00375b0d02ba340dbd4371e7babae356da930553b5386e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\geometry\\export\\layers\\inner-oblique-muscular-layer.10d",
+      "bytes": 94784,
+      "sha256": "91260fb56e3429e37bc58f01c69a902754607d59902aac8cd417618eb4cc2138"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\geometry\\export\\layers\\middle-circular-muscular-layer.10d",
+      "bytes": 94784,
+      "sha256": "390ea745f69f3f6dd3dd819c3738aa850047ddc0d237f1b50ac8d1a511e61cc3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\geometry\\export\\layers\\outer-longitudinal-muscular-layer.10d",
+      "bytes": 94784,
+      "sha256": "499fd2a4a111ea0fd64c41373f444d1a8ea3aea04516a833e9611a3f7c00aab8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\geometry\\export\\views\\coronal-mucosal-visual-dissection.10d",
+      "bytes": 73600,
+      "sha256": "b30cfcb0f1b21bc3b7f4960759428a1bcd392ab4dca957d6f7eb9941b11e26ea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\field-whole\\export\\adult-whole-stomach-cardia-fundus-body-pyloric-antrum-sphincter-longitudinal-mucosal-rugae-and-gastric-vascular-arcades-skl2.10d",
+      "bytes": 442496,
+      "sha256": "fe8da0bb7b1a580178ce4fe436624d5903c5c4a6d1ad46c0b9997fd5970c9849"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\field-pyloric\\export\\pyloric-antral-canal-sphincteric-lumen.10d",
+      "bytes": 219712,
+      "sha256": "0e9b8034e37428e4115542d4a9baa9d1f7b525bb04f42127d357f07ef1c2ba6b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\field-proximal-transit\\export\\proximal-transit-gastric-registration.10d",
+      "bytes": 257408,
+      "sha256": "4a13e27444441ee2c1401c5294e0132c0507b6858ec9f267c77a661603db307e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\field-outlet-transit\\export\\outlet-transit-gastric-registration.10d",
+      "bytes": 233536,
+      "sha256": "61b9920cfb0988213695af459a688c870d8146b456afaa2f5168899caa44831c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\field-fundic\\export\\gastric-fundic-corporeal-rugal-lumen.10d",
+      "bytes": 265984,
+      "sha256": "951592aa13625ff396c537fd61761840eca874b2116bde7a4ada472b8dc631e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\field-body-transit\\export\\body-transit-gastric-registration.10d",
+      "bytes": 269504,
+      "sha256": "9d1d5188485f4f264229ba395eb77fd4255f03daee302f529f7fc7ee7f666589"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\field-antral-transit\\export\\antral-transit-gastric-registration.10d",
+      "bytes": 267072,
+      "sha256": "359004cdc692fd9e6b103c428048123d9ded93c558099624af4bfa5ebdff221a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-b\\geometry\\export\\greater_arcade.10d",
+      "bytes": 25088,
+      "sha256": "2f2c2c877cb907f7883a163a534f3684902a5a78561b37b5131e15d104424033"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-b\\geometry\\export\\lesser_arcade.10d",
+      "bytes": 28544,
+      "sha256": "c8de65c85532f4e03a0d175d7e0e28c1876c11e692455e7d809bd1f75de062e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-b\\geometry\\export\\stomach.10d",
+      "bytes": 113088,
+      "sha256": "264067f613185e19105452cb0b94dbc4936605ea5beefde767c08892b83c70f5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-b\\geometry\\export\\whole.10d",
+      "bytes": 160064,
+      "sha256": "696682524346f3edd742949733a1df4aa26305c1f82723988fbe5d4ce066b53d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-b\\geometry\\export\\layers\\inner-oblique-muscular-layer.10d",
+      "bytes": 95040,
+      "sha256": "b0536f6d4f631458817a6bb61d7e9a715e9f151f1211d065adb3095941ae76f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-b\\geometry\\export\\layers\\middle-circular-muscular-layer.10d",
+      "bytes": 94784,
+      "sha256": "45f2e441c89a4798089a84707be3a132f952c991fb38013aa7d729e216e52abe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-b\\geometry\\export\\layers\\outer-longitudinal-muscular-layer.10d",
+      "bytes": 94784,
+      "sha256": "15a0211da8b0b2926ef162d6df7af53696a7516f3f53ceb6ebefb04623145ff2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-b\\geometry\\export\\views\\coronal-mucosal-visual-dissection.10d",
+      "bytes": 73600,
+      "sha256": "3df117e41ede74d38d45dd6771c72236b539e9502ed39e26f7bc77b4f36d00dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-a\\geometry\\export\\greater_arcade.10d",
+      "bytes": 25088,
+      "sha256": "d248ec8e97a66abfe1f7109e9f214a5f68fc326bfdc8c01be9fde1619327580d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-a\\geometry\\export\\lesser_arcade.10d",
+      "bytes": 28544,
+      "sha256": "c8de65c85532f4e03a0d175d7e0e28c1876c11e692455e7d809bd1f75de062e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-a\\geometry\\export\\stomach.10d",
+      "bytes": 113088,
+      "sha256": "898ef401812308a0a72e65795a4e81ca660e80489398b7807d13392c43b8bff5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-a\\geometry\\export\\whole.10d",
+      "bytes": 160064,
+      "sha256": "ab1f235b25bbf738eb5c0eba8dac828d718a26f2e11f12bbe8a2021aaf5a6486"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-a\\geometry\\export\\layers\\inner-oblique-muscular-layer.10d",
+      "bytes": 95040,
+      "sha256": "6c74d52788b5dfed8c111d2a07d2e66697b53387680fdbfab5e353c15c9405c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-a\\geometry\\export\\layers\\middle-circular-muscular-layer.10d",
+      "bytes": 94784,
+      "sha256": "f0b224a9860d73f346e727fcf9dce0985bb5dab8a054905baf5b96d9f61a8e09"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-a\\geometry\\export\\layers\\outer-longitudinal-muscular-layer.10d",
+      "bytes": 94784,
+      "sha256": "9debb49c212f89d5eac3a1d3f9a81ed36060a01adaa5d7667bb77da4fecfe02c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-a\\geometry\\export\\views\\coronal-mucosal-visual-dissection.10d",
+      "bytes": 73600,
+      "sha256": "d7796de02db81393b68964fbaae92f4c601b44d65ed28dd8ce900a8f1181bddb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-a\\field-pyloric\\export\\pyloric-antral-canal-sphincteric-lumen.10d",
+      "bytes": 219712,
+      "sha256": "0e9b8034e37428e4115542d4a9baa9d1f7b525bb04f42127d357f07ef1c2ba6b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-a\\field-proximal-transit\\export\\proximal-transit-gastric-registration.10d",
+      "bytes": 253312,
+      "sha256": "1504d2284deef285d3332ae48a96ba3f0f0985ac63ef6bfaa0f82a301150c19c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-a\\field-outlet-transit\\export\\outlet-transit-gastric-registration.10d",
+      "bytes": 233536,
+      "sha256": "61b9920cfb0988213695af459a688c870d8146b456afaa2f5168899caa44831c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-a\\field-fundic\\export\\gastric-fundic-corporeal-rugal-lumen.10d",
+      "bytes": 265984,
+      "sha256": "2ee406d7d5045f19a14b9cc5aede7e01185262db2868902aaedaeedaa5efd9ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-a\\field-body-transit\\export\\body-transit-gastric-registration.10d",
+      "bytes": 263744,
+      "sha256": "8f3ce847e7eefa50b966939805ab3c82f05a4b39368e693cfadcc4d1e9aafdd1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-a\\field-antral-transit\\export\\antral-transit-gastric-registration.10d",
+      "bytes": 267072,
+      "sha256": "359004cdc692fd9e6b103c428048123d9ded93c558099624af4bfa5ebdff221a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\adult-whole-stomach-cardia-fundus-body-pyloric-antrum-sphincter-longitudinal-mucosal-rugae-and-gastric-vascular-arcades-skl2.10d",
+      "bytes": 442496,
+      "sha256": "fe8da0bb7b1a580178ce4fe436624d5903c5c4a6d1ad46c0b9997fd5970c9849"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\antral-transit-gastric-registration.10d",
+      "bytes": 267072,
+      "sha256": "359004cdc692fd9e6b103c428048123d9ded93c558099624af4bfa5ebdff221a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\body-transit-gastric-registration.10d",
+      "bytes": 269504,
+      "sha256": "9d1d5188485f4f264229ba395eb77fd4255f03daee302f529f7fc7ee7f666589"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\gastric-fundic-corporeal-rugal-lumen.10d",
+      "bytes": 265984,
+      "sha256": "951592aa13625ff396c537fd61761840eca874b2116bde7a4ada472b8dc631e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\outlet-transit-gastric-registration.10d",
+      "bytes": 233536,
+      "sha256": "61b9920cfb0988213695af459a688c870d8146b456afaa2f5168899caa44831c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\proximal-transit-gastric-registration.10d",
+      "bytes": 257408,
+      "sha256": "4a13e27444441ee2c1401c5294e0132c0507b6858ec9f267c77a661603db307e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\pyloric-antral-canal-sphincteric-lumen.10d",
+      "bytes": 219712,
+      "sha256": "0e9b8034e37428e4115542d4a9baa9d1f7b525bb04f42127d357f07ef1c2ba6b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\actuator-witness\\body-contraction.10d",
+      "bytes": 21760,
+      "sha256": "123ba2ef57e51a576d13ecdc2b8603324d535fbd7f0b3e4fbe7efb32933c1031"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\actuator-witness\\body-recovered.10d",
+      "bytes": 23360,
+      "sha256": "4022d50008d56cba75622b3964c9a4b0c436c84021258a14cdc51414cf387945"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\actuator-witness\\body-rest.10d",
+      "bytes": 23360,
+      "sha256": "17b5718db0cf992fe7fad3d174fe9a5038fa4fd165c5000673228106139be040"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\actuator-witness\\pyloric-antrum-contraction.10d",
+      "bytes": 12160,
+      "sha256": "ef00c6876eae5fc892b9547c4f533d9d7999e69e8b78b05538b67e9148026f7b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\actuator-witness\\pyloric-antrum-recovered.10d",
+      "bytes": 11840,
+      "sha256": "f2258591888f4262fb9235ed027e98485050a7555a2718b7a75df7ffcb870b88"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\actuator-witness\\pyloric-antrum-rest.10d",
+      "bytes": 11840,
+      "sha256": "bd30cf29481b26614bae52024dc26d5ed256778eb868b02a2050d1584b2d8830"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\actuator-witness\\pyloric-sphincter-contraction.10d",
+      "bytes": 10496,
+      "sha256": "fb4fa887b8f9cf4f560c2583eabba97400917f0e5a17e3c4f7a67693a8bcfd78"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\actuator-witness\\pyloric-sphincter-recovered.10d",
+      "bytes": 10496,
+      "sha256": "3b731e4ac9721bc5af1a606411bfb3c4b299a8fb0de3e1863fd0c4fdb59c581d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\actuator-witness\\pyloric-sphincter-rest.10d",
+      "bytes": 10496,
+      "sha256": "903a60e730923dafc68e06e79f8b1662fe01f752a6c1304328143be33a00ea73"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\layers\\inner-oblique-muscular-layer.10d",
+      "bytes": 94784,
+      "sha256": "91260fb56e3429e37bc58f01c69a902754607d59902aac8cd417618eb4cc2138"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\layers\\middle-circular-muscular-layer.10d",
+      "bytes": 94784,
+      "sha256": "390ea745f69f3f6dd3dd819c3738aa850047ddc0d237f1b50ac8d1a511e61cc3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\layers\\outer-longitudinal-muscular-layer.10d",
+      "bytes": 94784,
+      "sha256": "499fd2a4a111ea0fd64c41373f444d1a8ea3aea04516a833e9611a3f7c00aab8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\organs\\greater_arcade.10d",
+      "bytes": 25088,
+      "sha256": "2f2c2c877cb907f7883a163a534f3684902a5a78561b37b5131e15d104424033"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\organs\\lesser_arcade.10d",
+      "bytes": 28544,
+      "sha256": "c8de65c85532f4e03a0d175d7e0e28c1876c11e692455e7d809bd1f75de062e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\organs\\stomach.10d",
+      "bytes": 113088,
+      "sha256": "166411e3a6ff3193b6624024fb2619f2e6f7bd1e4c5ba07494411b2166add815"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\views\\coronal-mucosal-visual-dissection.10d",
+      "bytes": 73600,
+      "sha256": "b30cfcb0f1b21bc3b7f4960759428a1bcd392ab4dca957d6f7eb9941b11e26ea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\adult-whole-stomach-cardia-fundus-body-pyloric-antrum-sphincter-longitudinal-mucosal-rugae-and-gastric-vascular-arcades-skl2.q42",
+      "bytes": 9363,
+      "sha256": "100e4457e4f877943a24edc46a6c9cf0a53176318e1bbe135bb6a1c35e16b702"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\element.q42",
+      "bytes": 9363,
+      "sha256": "d77f190f75c908ec93a7000c4361ad86682959f09620106ca58a27fc481c55e1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\native-c\\field-whole\\export\\sections\\coronal-whole-stomach-rugae-pylorus.json",
+      "bytes": 1005,
+      "sha256": "8d48c30385e847402925e61a227da21542041530590e642bcf7d35a8e0574ee6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3\\canonical\\strict\\export\\sections\\coronal-whole-stomach-rugae-pylorus.json",
+      "bytes": 1005,
+      "sha256": "8d48c30385e847402925e61a227da21542041530590e642bcf7d35a8e0574ee6"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}

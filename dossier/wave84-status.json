@@ -1,0 +1,9 @@
+{
+  "job": "DIG-STOMACH",
+  "assetId": "urn:qualia:anatomy:medical-atlas:digestive:adult-reference:adult-whole-stomach-cardia-fundus-body-pyloric-antrum-sphincter-longitudinal-mucosal-rugae-and-gastric-vascular-arcades-skl2:r3",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Original adult stomach teaching chart with continuous cardial inlet, fundic dome, body, lesser angular incisure, antrum, canal and muscular pyloric ring. Sculpted continuous mucosal rugae, separately registered inner oblique, middle circular and outer longitudinal bands, and lesser gastric and greater gastroepiploic arterial arcades.",
+  "openScope": "Synthetic distension and muscle thickness assumptions. The two named selections are regional sections of one physically continuous gastric lumen. The separately visualized wall coats are registered analytical leaves. Pyloric contraction and mixing channels are geometric actuation examples. Donor fitting, true pressure, flow, secretion, full vascular branches and clinical qualification remain open. The lesser-curvature vessel lies 2.808\u201310.725 mm from the stomach wall (median 7.273 mm). The greater-curvature vessel lies 2.673\u20139.688 mm away (median 6.362 mm). Both are finite hollow perigastric courses. Gastric wall branches, omental attachments and perfusion remain outside the modeled scope.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave76\\dig-stomach-rugae-arcades-r3"
+}
